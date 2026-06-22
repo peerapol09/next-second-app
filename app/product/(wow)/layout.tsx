@@ -1,0 +1,14 @@
+// nalayout 
+export default function Layout({children}: {children: React.ReactNode}) {
+    return (
+        <section>
+            <h1 className="text-2xl font-bold text-green-200 text-center mt-3 mb-3">
+                SAU Product SALE
+            </h1>
+            {children}
+            <h3 className="text-center mt-3 mb-3">
+                ✅สินค้าดี มีคุณภาพ🤩
+            </h3>
+        </section>
+    );
+}
